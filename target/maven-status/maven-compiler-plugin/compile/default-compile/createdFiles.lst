@@ -1,0 +1,4 @@
+com\mycompany\burgerparadiseapi\dao\ProductoDAO.class
+com\mycompany\burgerparadiseapi\dao\PedidoDAO.class
+com\mycompany\burgerparadiseapi\model\Producto.class
+com\mycompany\burgerparadiseapi\model\DetallePedido.class
